@@ -3,8 +3,8 @@
  * Prevent PHP warnings from breaking JSON output.
  * If mail() fails, it won't crash the frontend.
  */
-error_reporting(0);
-ini_set('display_errors', 0);
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
 
 require_once '../config/cors.php';
 require_once '../config/db.php';
